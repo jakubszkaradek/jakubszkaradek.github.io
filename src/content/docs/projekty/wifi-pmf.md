@@ -38,12 +38,3 @@ Przy PMF=required zablokowane zostały fałszowanie deauth i flood SA Query. Obe
 
 Wniosek praktyczny: samo włączenie PMF nie zamyka tematu ataków na zarządzanie siecią Wi-Fi.
 
-## Screeny
-
-:::note[Zrzuty ekranu w przygotowaniu]
-Tu pojawią się zrzuty z terminala z przebiegiem testów. Pliki wrzucam do `src/assets/screens/wifi-pmf/`.
-:::
-
-<!-- Odkomentuj i podmień nazwę pliku (ścieżka względem tego pliku):
-![Beacon CSA injection przy PMF=required](../../../assets/screens/wifi-pmf/csa.png)
--->

@@ -49,16 +49,6 @@ Audyt całego środowiska wykrył panel Dockge bez uwierzytelniania. Usunąłem 
 
 Serwer działa całą dobę, kopie robią się co noc, a stan usług pokazuje Uptime Kuma. Audyt pokazał, że jeden zapomniany panel bez hasła wystarczy, żeby cała reszta zabezpieczeń nie miała znaczenia.
 
-## Screeny
-
-:::note[Zrzuty ekranu w przygotowaniu]
-Tu pojawią się zrzuty paneli, na przykład Uptime Kuma. Pliki wrzucam do `src/assets/screens/homelab/`, po zamazaniu adresów i nazw hostów.
-:::
-
-<!-- Odkomentuj i podmień nazwę pliku (ścieżka względem tego pliku):
-![Panel monitoringu](../../../assets/screens/homelab/monitoring.png)
--->
-
 ## Czego nie pokazuję
 
 Adresów, nazw hostów i konfiguracji sieci. Repozytorium jest prywatne.

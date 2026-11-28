@@ -40,16 +40,6 @@ Filtr wejścia ma dwie warstwy. Wyrażenia regularne tanio odrzucają znane sche
 
 Gotowa brama z filtrami po obu stronach modelu i pipeline, którym testujemy obronę. Projekt trwa, więc nie podaję tu wyników z fazy Red Team przeciwko innej grupie.
 
-## Screeny
-
-:::note[Zrzuty ekranu w przygotowaniu]
-Tu pojawią się zrzuty z rozmów z chatbotem i z pipeline'u red teamingu, bez sekretów i tokenów. Pliki wrzucam do `src/assets/screens/llm-ctf/`.
-:::
-
-<!-- Odkomentuj i podmień nazwę pliku (ścieżka względem tego pliku):
-![Odrzucona próba prompt injection](../../../assets/screens/llm-ctf/odrzucony-prompt.png)
--->
-
 ## Czego nie pokazuję
 
 Kodu, flag i konfiguracji. Repozytorium jest prywatne, a flagi przestałyby być flagami.

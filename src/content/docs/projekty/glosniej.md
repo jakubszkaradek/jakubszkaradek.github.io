@@ -53,16 +53,6 @@ Zrobiłem też audyt własnego kodu i znalazłem w nim 47 problemów. 28 listopa
 
 System działa na produkcji i używa go 15 do 20 osób dziennie. Każda zmiana przechodzi lint, około 678 testów i build, zanim trafi na serwer. Baza ma codzienną kopię zapasową.
 
-## Screeny
-
-:::note[Zrzuty ekranu w przygotowaniu]
-Tu pojawią się zrzuty z aplikacji z zamazanymi danymi. Pliki wrzucam do `src/assets/screens/glosniej/`.
-:::
-
-<!-- Odkomentuj i podmień nazwę pliku (ścieżka względem tego pliku):
-![Harmonogram wydarzeń](../../../assets/screens/glosniej/harmonogram.png)
--->
-
 ## Czego nie pokazuję
 
 Kodu, bo repozytorium jest prywatne.
